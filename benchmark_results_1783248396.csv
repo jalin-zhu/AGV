@@ -1,0 +1,5 @@
+algorithm,avg_turnaround,max_turnaround,p50_turnaround,p90_turnaround,p95_turnaround,throughput,wall_time,runs
+Random,17.64,26.28,19.84,24.1,24.97,0.37,0.0,1
+Greedy,23.48,44.3,23.4,41.99,42.42,0.35,0.0,1
+GA,23.48,44.3,23.4,41.99,42.42,0.35,0.0,1
+ACO,24.02,43.55,26.18,37.62,40.3,0.34,0.0,1
